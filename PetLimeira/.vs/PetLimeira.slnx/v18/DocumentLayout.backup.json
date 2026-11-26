@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\forms\\tutorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\tutorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\forms\\animaisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\animaisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\forms\\formanimais.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\formanimais.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\petlimeira\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\petlimeira\\forms\\animaisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\animaisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|c:\\users\\felipe.gsoliveira1\\source\\repos\\petlimeira\\petlimeira\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\petlimeira\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F687CB99-C46E-58EF-A4B7-3F2F05904732}|PetLimeira\\PetLimeira.csproj|solutionrelative:petlimeira\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tutorForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\tutorForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\tutorForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\tutorForm.cs [Projeto]",
+              "RelativeToolTip": "PetLimeira\\Forms\\tutorForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T00:51:17.926Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormAnimais.resx",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\FormAnimais.resx",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\FormAnimais.resx",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\FormAnimais.resx",
+              "RelativeToolTip": "PetLimeira\\Forms\\FormAnimais.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-10-20T22:59:14.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\MainForm.cs [Projeto]",
+              "RelativeToolTip": "PetLimeira\\Forms\\MainForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T00:44:10.585Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnimaisForm.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\AnimaisForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\AnimaisForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\AnimaisForm.cs*",
+              "RelativeToolTip": "PetLimeira\\Forms\\AnimaisForm.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T00:41:56.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Models\\Animal.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Models\\Animal.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Models\\Animal.cs*",
+              "RelativeToolTip": "PetLimeira\\Models\\Animal.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T00:18:42.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Data\\AppDbContext.cs*",
+              "RelativeToolTip": "PetLimeira\\Data\\AppDbContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T01:06:32.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AnimaisForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\AnimaisForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\AnimaisForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\AnimaisForm.cs [Projeto]*",
+              "RelativeToolTip": "PetLimeira\\Forms\\AnimaisForm.cs [Projeto]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T00:41:25.365Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\MainForm.cs",
+              "RelativeToolTip": "PetLimeira\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAlwHYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T00:44:13.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Models\\Usuario.cs",
+              "RelativeToolTip": "PetLimeira\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T00:47:56.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "PetLimeira\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwE4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T00:27:47.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "PetLimeira\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\felipe.gsoliveira1\\source\\repos\\PetLimeira\\PetLimeira\\Forms\\LoginForm.cs [Projeto]",
+              "RelativeToolTip": "PetLimeira\\Forms\\LoginForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T00:20:11.318Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
